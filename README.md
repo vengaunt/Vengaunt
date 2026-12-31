@@ -29,10 +29,20 @@
 
 ### ⚙️ Selected Work
 
+**Game & Engine Engineering**
+
 - **[VaRest](https://github.com/vengaunt/VaRest)** — Keeping the original Unreal Engine Blueprint REST API alive, with the original creator's permission.
-- **[MSI GPU Mode](https://github.com/ege-adam/msi-gpu-mode/releases/tag/v0.1.2)** — Tested and confirmed a GPU mode detection fix for MSI laptops on Linux.
 - **[UE VR Framework](https://github.com/vengaunt/UE-VR-Framework)** — An original OpenXR-first, MIT-licensed VR interaction framework for UE5, in early development.
+- **[Procedural Ladder](https://github.com/vengaunt/ue5-ProceduralLadder)** — Procedural ladder generation and character climbing for UE5.
+- **[Tactical Shooter Doors](https://github.com/vengaunt/TacticalShooterDoors)** — Multiplayer-ready, replicated Blueprint door interaction system for UE5.3.
+- **[UE Plugin Version Changer](https://github.com/vengaunt/ue-plugin-version-changer)** — Batch utility to rebuild Unreal Engine plugins against different engine versions.
+
+**Systems & Applications**
+
+- **[MSI GPU Mode](https://github.com/ege-adam/msi-gpu-mode/releases/tag/v0.1.2)** — Tested and confirmed a GPU mode detection fix for MSI laptops on Linux.
 - **[Tanıla!](https://tanila.org/)** — An interactive educational game built around clinical reasoning.
+- **[Resend Mail](https://github.com/vengaunt/resend-smtp)** — Self-hosted local mailbox using Resend's API and SMTP.
+- **[API to SQL](https://github.com/vengaunt/api-to-sql)** — Python utility for transforming JSON API responses into SQL schemas and inserts.
 
 ---
 

@@ -2,7 +2,7 @@
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHNyc3VsaGZmZ2xuZXd6bmJ6a2tzZ3MxZno3OXhkbDA4eWRjd3Y0bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1pHO2MNOLzSX6/giphy.gif" width="480" alt="Fortuna Favors the Bold">
 </p>
 <h1 align="center">I'm Vengaunt.</h1>
-<h3 align="center">Software Engineer |  Cybersecurity Professional</h3>
+<h3 align="center">Software Engineer | Cybersecurity Professional</h3>
 
 
 
@@ -16,24 +16,34 @@
 - 🧪 An IDE is like a laboratory. I experiment with the code to get the best for the mankind.
 ---
 
-### 🧰 Tech Stack
+### 🧰 Tools of the Trade
 
-**Languages**  
-`C#` | `C++` | `Python` | `JavaScript` | `Java/Kotlin` | `Bash` | `React`
+| Discipline | Stack |
+| :--- | :--- |
+| **Languages** | `C++` · `C#` · `Python` · `JavaScript` · `TypeScript` · `Java` · `Kotlin` · `Bash` |
+| **Game & Simulation** | `Unreal Engine` · `Blueprints` · `OpenXR` · `Pixel Streaming` |
+| **Web & Backend** | `React` · `Next.js` · `Node.js` · `PostgreSQL` · `REST APIs` · `Vercel` |
+| **Systems & Security** | `Linux` · `Git` · `GitHub Actions` · `Reverse Engineering` · `Digital Forensics` · `Penetration Testing` · `OSINT` |
+
+---
+
+### ⚙️ Selected Work
+
+- **[VaRest](https://github.com/vengaunt/VaRest)** — Keeping the original Unreal Engine Blueprint REST API alive, with the original creator's permission.
+- **[MSI GPU Mode](https://github.com/ege-adam/msi-gpu-mode/releases/tag/v0.1.2)** — Tested and confirmed a GPU mode detection fix for MSI laptops on Linux.
+- **[UE VR Framework](https://github.com/vengaunt/UE-VR-Framework)** — An original OpenXR-first, MIT-licensed VR interaction framework for UE5, in early development.
+- **[Tanıla!](https://tanila.org/)** — An interactive educational game built around clinical reasoning.
 
 ---
 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vengaunt&show_icons=true&theme=radical&hide_border=true" alt="Vengaunt's GitHub stats" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vengaunt&theme=radical&hide_border=true" />
-  <br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vengaunt&theme=radical" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vengaunt&theme=radical" alt="Vengaunt's GitHub activity" />
 </p>
 
 ---
+
 
 ### ✨ Final Words
 

@@ -29,7 +29,21 @@
 
 ### ⚙️ Selected Work
 
-**Game & Engine Engineering**
+**Commercial Games & Studio Work**
+
+- **[Contain](https://store.steampowered.com/app/2186700/Contain/)** — Led the UE5 programming team during early access, working on multiplayer networking, backend services and storefront integrations.
+- **[Beach Invasion 1945 - Pacific](https://store.steampowered.com/app/2390480/Beach_Invasion_1945__Pacific/)** — Generalist gameplay programmer on the UE4 team through the PC release.
+- **[Revenge of the Mage](https://store.steampowered.com/app/2287150/Revenge_of_the_Mage/)** — Generalist Unreal Engine 5 programmer during early development.
+- **[EvilPunk](https://store.steampowered.com/app/2968260/EvilPunk/)** — VR programming on a commercial Unreal Engine 5 shooter.
+
+**Applied Engineering & Products**
+
+- **[Configgo Digital Twin](https://ziyabahceci.dev/projects/configgo)** — Led development of a browser-accessible UE5 real estate digital twin with Pixel Streaming and live CRM integration.
+- **[SOEERA & SOEERA Circle](https://ziyabahceci.dev/projects/soeera)** — Engineering leadership across web and mobile; built the iOS and Android venue reservation app with Capacitor.
+- **[Teknofinal E-Commerce App](https://teknofinal.com)** — Converted an existing e-commerce website into a native Android app with full shopping functionality.
+- **[Atom Mixer](https://www.youtube.com/watch?v=jb4lquBvETg) & [Galaxy Explorer](https://www.youtube.com/watch?v=SMHaEeCsolk)** — Two Unity educational games developed for Legends of Learning.
+
+**Open Source & Engine Engineering**
 
 - **[VaRest](https://github.com/vengaunt/VaRest)** — Keeping the original Unreal Engine Blueprint REST API alive, with the original creator's permission.
 - **[UE VR Framework](https://github.com/vengaunt/UE-VR-Framework)** — An original OpenXR-first, MIT-licensed VR interaction framework for UE5, in early development.
@@ -43,6 +57,25 @@
 - **[Tanıla!](https://tanila.org/)** — An interactive educational game built around clinical reasoning.
 - **[Resend Mail](https://github.com/vengaunt/resend-smtp)** — Self-hosted local mailbox using Resend's API and SMTP.
 - **[API to SQL](https://github.com/vengaunt/api-to-sql)** — Python utility for transforming JSON API responses into SQL schemas and inserts.
+
+---
+
+### 🛡️ Security Research & Engineering
+
+- **Adversary Analysis** — Malware reverse engineering and behavior analysis in controlled environments.
+- **Digital Forensics** — Evidence-based reconstruction of intrusion timelines and incident activity.
+- **Application Security** — Authorized penetration testing and defensive security engineering.
+- **Published Work** — Author of *Siber Saldırılar ve IoT* (Cyberattacks and IoT), a Turkish-language book chapter on connected-device security.
+
+Technical findings are grounded in reproducible evidence. Client identities and confidential case records remain private.
+
+---
+
+### 🏅 Recognition
+
+- **[Vladimir Alyamkin](https://github.com/ufna/VaRest/blob/13838baebf5c496ff19d562eb94c825f0f842b14/README.md#L32-L35)** — VaRest's original creator directs Blueprint users to the 1.x fork I maintain.
+- **[Foro3D](https://foro3d.com/2026/diciembre/que-ha-sido-de-varest-en-el-2026.html)** — Coverage of the VaRest continuation and its Unreal Engine request-lifecycle fix.
+- **[MSI GPU Mode v0.1.2](https://github.com/ege-adam/msi-gpu-mode/releases/tag/v0.1.2)** — Release-note credit for reporting and verifying the GPU mode detection fix on MSI hardware.
 
 ---
 
